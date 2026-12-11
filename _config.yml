@@ -8,10 +8,10 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Your Name / Site Title"
+site_theme               : "mint" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
+title                    : "Rachel Payne / Ph.D. Candidate, University of Virginia"
 title_separator          : "-"
-name                     : &name "Your Name"
+name                     : &name "Rachel Payne"
 description              : &description "Your Name's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://academicpages.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
@@ -26,11 +26,17 @@ author:
   avatar           : "profile.png"
   name             : "Your Sidebar Name"
   pronouns         : # example: "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
-  location         : "Earth"
-  employer         : "Red Brick University"
+  bio              : "I am a fourth-year Ph.D. candidate working on my dissertation in the Department of Politics at the University of Virginia. My primary research agenda focuses on the bureaucratic and institutional politics behind assimilationist efforts of the United States government during the nineteenth and twentieth centuries. 
+
+Growing up near the Yakama Reservation in central Washington state exposed me to the long-term consequences of federal policy and the unequal political and economic conditions that many Indigenous nations continue to navigate today. In particular, my proximity to the Confederated Tribes and Bands of the Yakama Nation shaped my awareness of how tribal governments, communities, and leaders actively work to preserve sovereignty, culture, and self-determination in the face of enduring institutional constraints due to systemic injustice. These experiences inform my research, which seeks to uncover how federal policy and institutional structures have historically affected Native American tribes and how these policies continue to influence tribal sovereignty and self-determination today. 
+
+I completed a Master's in Foreign Affairs at UVA in the Spring of 2025. Prior to this, I was a visiting scholar at Oxford University through Wycliffe Hall, where I explored the global history of the twentieth century and its intersection with politics. I hold a B.A. in Political Science from Point Loma Nazarene University, at which time I also participated as a scholar in the Leadership Alliance National Symposium through the University of Pennsylvania.
+
+"
+  location         : "Charlottesville, VA"
+  employer         : "University of Virginia"
   uri              : # URL
-  email            : "none@example.org" 
+  email            : "jxr7uc@virginia.edu" 
 
   # Academic websites
   academia         : # URL
